@@ -1,2 +1,0 @@
-# HeoMOD
-Telegram-bot 
